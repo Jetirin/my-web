@@ -1,0 +1,11 @@
+*{
+    box-sizing:  border-box;
+}
+.gallery img {
+    width: 100%;
+}
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: red;
+}
